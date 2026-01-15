@@ -22,3 +22,6 @@ jobs:
         with:
           provider: aws
           stack: prod
+        env:
+          AWS_REGION: us-west-2
+          AWS_ROLE_ARN: arn:aws:iam::933841849165:role/defang-cd-CIRole
